@@ -1,0 +1,1 @@
+Open index.html in a browser or deploy this folder as a static website on Vercel. The official supplied logo is embedded in the HTML; logo.png is included for future edits. Gameplay is unchanged.
